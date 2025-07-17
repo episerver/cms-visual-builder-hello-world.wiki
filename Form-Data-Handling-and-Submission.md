@@ -1,7 +1,3 @@
-# Form Data Handling and Submission
-
-This document explains how to handle form data in the CMS Visual Builder Forms project and how to submit data to external storage or webhooks.
-
 ## Overview
 
 The form system uses a shared `formState` object to collect and manage form data from multiple form elements. Each form element updates this shared state when users interact with it, and the submit element sends this data to external endpoints.
